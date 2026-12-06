@@ -1,0 +1,83 @@
+{
+ "id": "clean-sales",
+ "kind": "clean",
+ "title": "Sales Overview",
+ "dataset": [
+  [
+   300,
+   10
+  ],
+  [
+   100,
+   10
+  ],
+  [
+   120,
+   10
+  ],
+  [
+   80,
+   10
+  ]
+ ],
+ "kpis": [
+  {
+   "label": "Total Revenue",
+   "value": 600,
+   "agg": "sum",
+   "col": 0
+  },
+  {
+   "label": "Total Orders",
+   "value": 40,
+   "agg": "sum",
+   "col": 1
+  },
+  {
+   "label": "Regions",
+   "value": 4,
+   "agg": "count",
+   "col": 0
+  }
+ ],
+ "table_rows": [
+  [
+   "North",
+   300,
+   10
+  ],
+  [
+   "South",
+   100,
+   10
+  ],
+  [
+   "East",
+   120,
+   10
+  ],
+  [
+   "West",
+   80,
+   10
+  ]
+ ],
+ "chart": {
+  "type": "bar",
+  "series": {
+   "Revenue": [
+    300,
+    100,
+    120,
+    80
+   ]
+  },
+  "categories": [
+   "North",
+   "South",
+   "East",
+   "West"
+  ],
+  "axis_min": 0
+ }
+}
